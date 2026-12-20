@@ -1,0 +1,15 @@
+{
+    "name": "roadmapai",
+    "description": "The official RoadmapAI plugin for Claude.",
+    "owner": {
+        "name": "RoadmapAI",
+        "email": "support@theroadmapai.com",
+        "url": "https://theroadmapai.com"
+    },
+    "plugins": [
+        {
+            "name": "roadmapai",
+            "source": "./"
+        }
+    ]
+}

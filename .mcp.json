@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+        "roadmapai": {
+            "type": "http",
+            "url": "https://theroadmapai.com/mcp"
+        }
+    }
+}

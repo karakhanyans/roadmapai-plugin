@@ -1,0 +1,32 @@
+{
+    "name": "roadmapai",
+    "displayName": "RoadmapAI",
+    "version": "1.0.0",
+    "description": "Work with your RoadmapAI product roadmap from Claude: triage feature requests captured from Discord, Slack and email, import changelogs, mark shipped work as completed and write release notes.",
+    "author": {
+        "name": "RoadmapAI",
+        "url": "https://theroadmapai.com",
+        "email": "support@theroadmapai.com"
+    },
+    "homepage": "https://theroadmapai.com/integrations/claude",
+    "license": "MIT",
+    "keywords": [
+        "roadmap",
+        "feature-requests",
+        "feedback",
+        "changelog",
+        "product-management",
+        "mcp"
+    ],
+    "icon": "./logo.png",
+    "documentationUrl": "https://theroadmapai.com/integrations/claude",
+    "supportUrl": "https://theroadmapai.com/integrations/claude",
+    "privacyPolicyUrl": "https://theroadmapai.com/privacy",
+    "termsOfServiceUrl": "https://theroadmapai.com/terms",
+    "network": {
+        "hosts": [
+            "theroadmapai.com"
+        ]
+    },
+    "repository": "https://github.com/karakhanyans/roadmapai-plugin"
+}

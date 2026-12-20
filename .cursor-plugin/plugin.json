@@ -1,0 +1,21 @@
+{
+    "name": "roadmapai",
+    "version": "1.0.0",
+    "description": "Work with your RoadmapAI product roadmap: triage feature requests captured from Discord, Slack and email, import changelogs, mark shipped work as completed and write release notes.",
+    "author": {
+        "name": "RoadmapAI",
+        "email": "support@theroadmapai.com"
+    },
+    "homepage": "https://theroadmapai.com",
+    "repository": "https://github.com/karakhanyans/roadmapai-plugin",
+    "license": "MIT",
+    "keywords": [
+        "roadmap",
+        "feature-requests",
+        "feedback",
+        "changelog",
+        "product-management",
+        "mcp"
+    ],
+    "logo": "assets/logo.png"
+}

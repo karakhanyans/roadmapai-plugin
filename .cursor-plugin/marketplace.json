@@ -1,0 +1,16 @@
+{
+    "name": "roadmapai",
+    "owner": {
+        "name": "RoadmapAI",
+        "email": "support@theroadmapai.com"
+    },
+    "metadata": {
+        "description": "The official RoadmapAI plugin for Grok Bot, Grok Build and Cursor."
+    },
+    "plugins": [
+        {
+            "name": "roadmapai",
+            "source": "./"
+        }
+    ]
+}

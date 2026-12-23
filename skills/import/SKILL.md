@@ -6,7 +6,7 @@ argument-hint: "[file or text]"
 
 # Import into RoadmapAI
 
-Source: whatever the user gave with the request. If it names a file, read the file (for example `CHANGELOG.md`). If it is empty, ask the user to paste the text or name a file.
+Source: whatever the user gave with the request. If it names a document, read it. If it is empty, ask the user to paste the text or name a file.
 
 1. Call `get-roadmap-overview` for the project's statuses and categories.
 2. Split the source into distinct items and merge lines that describe the same thing. Skip housekeeping such as version bumps and dependency updates.

@@ -6,7 +6,7 @@ argument-hint: "[item title or id]"
 
 # Pick the next roadmap item to build
 
-Item: $ARGUMENTS. If it is empty, help the user choose.
+Item: whatever the user named with the request. If they named none, help them choose.
 
 1. Call `get-roadmap-overview`, then `list-roadmap-items` for the Planned and Under Review statuses, sorted by votes.
 2. Show the top five with type, votes, status and a one-line summary, and recommend one: weigh votes, bugs before features, and how much of this codebase it touches.

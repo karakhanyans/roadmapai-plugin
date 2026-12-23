@@ -6,7 +6,7 @@ argument-hint: "[since YYYY-MM-DD]"
 
 # Write release notes from RoadmapAI
 
-Period: since $ARGUMENTS (default: 30 days ago).
+Period: since the date the user gave (default: 30 days ago).
 
 1. Call `get-roadmap-overview` to find the status that means done (usually Completed).
 2. Call `list-roadmap-items` with that status, `completed_since` set to the start date and sort `recently_completed`. Page until `has_more` is false.

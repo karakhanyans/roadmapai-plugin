@@ -1,14 +1,10 @@
-# RoadmapAI plugin for Claude, Grok and Cursor
+# RoadmapAI for Claude
 
-Connects Claude, Grok Bot, Grok Build and Cursor to your [RoadmapAI](https://theroadmapai.com) roadmap through the RoadmapAI MCP server and adds skills for the everyday roadmap work.
+RoadmapAI turns feature requests from Discord, Slack, email and other channels into one ranked public roadmap. This plugin connects Claude to your [RoadmapAI](https://theroadmapai.com) account and adds skills for the everyday roadmap work.
 
-## Getting started
+## Use it
 
-- **Claude (claude.ai, Claude Desktop, Cowork and Claude Code):** add RoadmapAI from the Claude plugin directory, then sign in to RoadmapAI when Claude asks.
-- **Grok Bot, Grok Build and Cursor:** add RoadmapAI from the plugin marketplace, then sign in to RoadmapAI when asked.
-- **grok.com and other MCP clients:** add a custom connector with the address https://theroadmapai.com/mcp and sign in to RoadmapAI when asked.
-
-You need a RoadmapAI account (the free trial works).
+Add the plugin, then connect the RoadmapAI connector from the plugin's Connectors tab and sign in with your RoadmapAI account. It works with any RoadmapAI plan or trial.
 
 ## Skills
 

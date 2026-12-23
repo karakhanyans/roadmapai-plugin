@@ -12,4 +12,4 @@ Period: since the date the user gave (default: 30 days ago).
 2. Call `list-roadmap-items` with that status, `completed_since` set to the start date and sort `recently_completed`. Page until `has_more` is false.
 3. Group the items under **New**, **Improved** and **Fixed** (bugs), most-voted first, one line each in plain user-facing language, linking each item's public URL.
 4. Open with a one-sentence summary and the total number of community votes behind what shipped.
-5. If the repository has a `CHANGELOG.md` and the user wants the notes there, add them as a new entry at the top in the file's existing format.
+5. If the user wants the notes added to the project's changelog, add them as a new entry at the top, in the existing format.

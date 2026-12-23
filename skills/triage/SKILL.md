@@ -8,7 +8,7 @@ argument-hint: "[project]"
 
 Detected requests are suggestions RoadmapAI's AI pulled from Discord, Slack, email, Intercom and other channels. They are unverified until a person approves them.
 
-Project: $ARGUMENTS (if empty, use the only project, or ask which one when `list-projects` returns several).
+Project: the one the user named with the request (if none, use the only project, or ask which one when `list-projects` returns several).
 
 1. Call `get-roadmap-overview` for the project's statuses and categories, then `list-detected-requests` for pending requests, oldest first.
 2. Take one request at a time. Show the original message, the author, the source channel, the AI's suggested title and type, and its confidence.

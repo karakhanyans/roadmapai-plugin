@@ -6,7 +6,7 @@ argument-hint: "[item title or id]"
 
 # Mark work as shipped in RoadmapAI
 
-Item: $ARGUMENTS. If it is empty, work out what shipped from the current branch: run `git log --oneline -20` and look at the branch name and recent commit messages, and the pull request if `gh` is available.
+Item: whatever the user named with the request. If they named none, work out what shipped from the current branch name, the recent commit messages and the pull request, if there is one.
 
 1. Call `get-roadmap-overview` for the statuses, then search `list-roadmap-items` with the key words of the change. Show the best matches with their status and vote count, and ask the user to confirm which item this is. If none matches, offer to create one with `create-roadmap-items`.
 2. Add an internal note with `add-internal-note`: what changed in one or two sentences, plus the pull request or commit link. Internal notes are visible only to the team.
